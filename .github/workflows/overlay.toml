@@ -2382,6 +2382,13 @@ github_account = "gouwazi"
 # live package only
 #["net-libs/jzmq"]
 
+["net-mail/vandelay"]
+source = "github"
+github = "stalwartlabs/vandelay"
+use_latest_release = true
+prefix = "v"
+github_account = "slchris"
+
 ["net-misc/aliyundrive-webdav"]
 source = "github"
 github = "messense/aliyundrive-webdav"
